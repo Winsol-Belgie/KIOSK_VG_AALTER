@@ -1,0 +1,11 @@
+# Flow-exports bevatten het GitHub-token in de Authorization-header.
+# GitHub detecteert tokens automatisch en trekt ze in.
+# Bewaar exports lokaal of in een private omgeving (bv. SharePoint).
+*.zip
+
+# Tijdelijke testbestanden
+beep-test.html
+
+# OS-bestanden
+.DS_Store
+Thumbs.db
